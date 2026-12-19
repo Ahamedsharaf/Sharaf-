@@ -12,7 +12,7 @@ const caseStudy = (slug, title, tag, summary, interest, sections, ctaLabel, ctaH
 const studies = [
   caseStudy("aftermagic-ai", "Aftermagic AI", "Product",
     "How I bring a creative brief, image references and several AI models into one workspace.", 200, [
-      section("Starting with a brief", "When I make a product ad, the script, reference images and shot list all describe the same product. A change to the brief can affect every shot. As co-founder and CTO of Aftermagic AI, I work on keeping those materials together as the creative direction changes."),
+      section("Starting with a brief", "When I make a product ad, the script, reference images and shot list all describe the same product. A change to the brief can affect every shot. As co-founder of Aftermagic AI, I work on keeping those materials together as the creative direction changes."),
       section("From a script to a shot", "I use the workspace to develop an idea in text, choose a model for the image and compare the result with the brief. I also work on the product’s interface and brand identity. My own production work helps me spot where a choice of model or a missing reference gets in the way."),
       section("What I check", "For a product close-up, I look at the shape of the packaging, the label and the way the light falls across it. If the next shot changes any of those details, I revisit the reference before moving on to the edit.")
     ], "Explore Aftermagic AI", aftermagic),
@@ -26,7 +26,7 @@ const studies = [
 
 const roles = {
   "Aftermagic AI": {
-    role: "Co-Founder & CTO", company: "Aftermagic AI",
+    role: "Co-Founder", company: "Aftermagic AI",
     period: "July 2024 – Present · Part-time",
     description: "I co-founded [Aftermagic AI](https://aftermagicai.com/) and help build its workspace for text, images, research and project files. As an AI creative producer, I write scripts, storyboard commercials and UGC-style ads, and edit generated footage. I use these projects to test how the product handles prompts, references and revisions."
   },
@@ -101,8 +101,8 @@ export function updateProfile(source) {
   const samples = next.categories.filter(c => c.enabled).flatMap(c => c.videos.filter(v => v.status === "published" && v.assetId));
   if (samples.length !== 30 || next.experience.length !== 5) throw Error("Review content changes before applying this migration");
   Object.assign(next.site, {
-    identity: "AI Creative Producer · Co-Founder & CTO at Aftermagic AI",
-    description: "Ahamed Sharaf is an AI creative producer in Sri Lanka and co-founder and CTO of Aftermagic AI. Explore AI commercials, UGC-style ads, motion design and creative tools.",
+    identity: "AI Creative Producer",
+    description: "Ahamed Sharaf is an AI creative producer in Sri Lanka and co-founder of Aftermagic AI. Explore AI commercials, UGC-style ads, motion design and creative tools.",
     introduction: [
       "I make AI commercials, UGC-style ads and motion graphics. I write the script, plan the shots and edit the generated footage into a finished ad.",
       "At [Aftermagic AI](https://aftermagicai.com/), I build tools that keep scripts, reference images and research together across AI models."
