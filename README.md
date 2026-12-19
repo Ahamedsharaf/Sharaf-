@@ -1,6 +1,6 @@
 # Ahamed Sharaf’s portfolio
 
-This repository tracks the public résumé, content updates and mobile playback changes for [sharaf.bond](https://sharaf.bond/). The existing site and admin run on the Cloudflare Worker named `ahamed-portfolio`. Cloudflare serves the portfolio from that Worker and stores editable content in D1. GitHub hosts the [public résumé](Ahamed-Sharaf-Resume.pdf), which omits the phone number. Replace that PDF in place to maintain the download link.
+This repository tracks the public résumé, content updates and mobile playback changes for [sharaf.bond](https://sharaf.bond/). The existing site and admin run on the Cloudflare Worker named `ahamed-portfolio`. Cloudflare serves the portfolio from that Worker and stores editable content in D1. GitHub hosts the [public résumé](Ahamed-Sharaf-Resume.pdf), which omits the phone number. The [résumé link](https://sharaf.bond/resume.pdf) uses the standalone `ahamed-portfolio-resume` Worker on the résumé path only. It fetches the public PDF from this branch with a five-minute cache. The fallback is the same file bundled as an `application/octet-stream` data module alongside `edge/resume.mjs`. Refresh that module when updating the public PDF.
 
 ## Profile content
 

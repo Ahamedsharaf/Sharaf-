@@ -1,7 +1,7 @@
 // One-time migration for the December 2026 portfolio. Input and output are CMS
 // content objects. Keep the public site editable, with no runtime overrides.
 const linkedin = "https://www.linkedin.com/in/ahamed-sharaf-6b0103337/";
-const resume = "https://raw.githubusercontent.com/Ahamedsharaf/Sharaf-/main/Ahamed-Sharaf-Resume.pdf";
+const resume = "https://sharaf.bond/resume.pdf";
 const aftermagic = "https://aftermagicai.com/";
 const section = (heading, ...paragraphs) => ({ heading, paragraphs });
 const caseStudy = (slug, title, tag, summary, interest, sections, ctaLabel, ctaHref) => ({
