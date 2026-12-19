@@ -1,6 +1,14 @@
-# Sharaf portfolio media performance
+# Ahamed Sharaf’s portfolio
 
-This repository tracks the mobile playback update for [sharaf.bond](https://sharaf.bond/). The existing site and admin run on the Cloudflare Worker named `ahamed-portfolio`. This repository contains the performance patch for that Worker. Cloudflare receives the deployment directly.
+This repository tracks the public résumé, content updates and mobile playback changes for [sharaf.bond](https://sharaf.bond/). The existing site and admin run on the Cloudflare Worker named `ahamed-portfolio`. Cloudflare serves the portfolio from that Worker and stores editable content in D1. GitHub hosts the [public résumé](Ahamed-Sharaf-Resume.pdf), which omits the phone number. Replace that PDF in place to maintain the download link.
+
+## Profile content
+
+The December 2026 revision aligns the introduction and work history with LinkedIn, adds two case studies and corrects project dates, links and article content. The CMS remains the source of truth. Editing a file here does not publish CMS changes.
+
+The one-time migration in `content/profile-2026-12.mjs` accepts a CMS content object. Run `node content/verify-profile.mjs /path/to/content.json` against the corresponding export to check the transformation without writing to the site. Keep CMS exports private. Use the admin editor for subsequent revisions.
+
+## Video playback
 
 - `edge/portfolio-performance.mjs` provides lazy poster loading, tap-to-play delivery, and the phone carousel behavior.
 - `edge/install-worker.mjs` integrates the module with the deployed Worker and checks that the source anchors match before editing it.
