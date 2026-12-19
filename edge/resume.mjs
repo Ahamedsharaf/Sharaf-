@@ -1,6 +1,6 @@
 import bundled from "./Ahamed-Sharaf-Resume.pdf";
 
-const source = "https://raw.githubusercontent.com/Ahamedsharaf/Sharaf-/main/Ahamed-Sharaf-Resume.pdf";
+const source = "https://raw.githubusercontent.com/Ahamedsharaf/Sharaf-/main/Ahamed-Sharaf-Resume.pdf?version=cofounder";
 
 // The public PDF is also packaged as a data module for offline delivery.
 async function publicResume() {
